@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InstaClone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">InstaClone</div>
+    <div class="nav-links">
+      <button id="homeBtn" class="nav-btn active">Home</button>
+      <button id="uploadBtn" class="nav-btn">Upload</button>
+      <button id="profileBtn" class="nav-btn">Profile</button>
+    </div>
+  </nav>
+
+  <!-- Upload Section -->
+  <section class="upload-section hidden" id="uploadSection">
+    <h2>Create a Post</h2>
+    <input type="file" id="photoInput" accept="image/*">
+    <input type="text" id="captionInput" placeholder="Write a caption...">
+    <button id="postBtn">Post</button>
+  </section>
+
+  <!-- Feed Section -->
+  <section class="feed" id="feed"></section>
+
+  <!-- Profile Section -->
+  <section class="profile hidden" id="profileSection">
+    <h2>Your Profile</h2>
+    <p>Posts: <span id="postCount">0</span></p>
+    <div class="profile-feed" id="profileFeed"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
